@@ -1,0 +1,115 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+header {
+    background-color: #35424a;
+    color: #ffffff;
+    padding: 10px 0;
+    text-align: center;
+}
+
+#todo-app {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  border: 1px solid rgba(255,255,255,0.3);
+}
+
+#todo-app h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#todo-app input[type="text"] {
+    width: 50%;
+    padding: 12px;
+    border: none;
+    filter: opacity(50%);
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+#todo-app button {
+    padding: 10px 18px;
+    border: none;
+    background-color: #35424a;
+    color: #ffffff;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#todo-app button#add:hover {
+    background-color: #45a049;
+}
+#todo-app button#sort:hover {
+    background-color: yellow;
+    color: black;
+}
+#todo-app button#clear:hover {
+    background-color: #ff0000;
+    color: rgb(255, 255, 255);
+}
+
+#todo-app input[type="checkbox"] {
+   cursor: pointer;
+}
+
+#todo-app div {
+    list-style-type: none;
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px 0;
+    margin-bottom: 20px;
+}
+
+#todo-app div button {
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    margin-right: 10px;
+    border: none;
+    background-color: #ff4d4d;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    color: #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#todo-app div button:hover {
+    background-color: #cc0000;
+}
+
+.task {
+    margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.35);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255,255,255,0.4);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  margin-bottom: 16px;
+  transition: all 0.3s ease;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+}
+
+.task span {
+  flex: 1;
+}
+
